@@ -1,0 +1,27 @@
+{
+  "name": "Internet Monitor Universal OTA Preview",
+  "version": "3.3.0",
+  "builds": [
+    {
+      "chipFamily": "ESP32",
+      "parts": [
+        {
+          "path": "bootloader-330.bin",
+          "offset": 4096
+        },
+        {
+          "path": "partitions-330.bin",
+          "offset": 32768
+        },
+        {
+          "path": "boot_app0-330.bin",
+          "offset": 57344
+        },
+        {
+          "path": "IM-3.3.0.bin",
+          "offset": 65536
+        }
+      ]
+    }
+  ]
+}
