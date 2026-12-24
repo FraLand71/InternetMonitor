@@ -1,12 +1,12 @@
 {
   "name": "Internet Monitor Universal",
-  "version": "3.2.5-test",
+  "version": "3.2.5",
   "builds": [
     {
       "chipFamily": "ESP32",
       "parts": [
         {
-          "path": "InternetMonitor_3.2.5-test_Universal.merged.bin",
+          "path": "InternetMonitor_3.2.5_Universal.merged.bin",
           "offset": 0
         }
       ]
