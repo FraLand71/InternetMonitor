@@ -1,24 +1,26 @@
-# Internet Monitor 3.2.5 Universal
+# Internet Monitor 3.2.6 Universal
 
 One firmware supports both ILI9341 and ST7789 displays on the 2.8″ ESP32-2432S028R (CYD).
 
-[Install via USB](https://fraland71.github.io/InternetMonitor/) · [Download merged firmware](firmware/InternetMonitor_3.2.5_Universal.merged.bin) (ESP32, offset 0x0)
+[Install via USB](https://fraland71.github.io/InternetMonitor/) · [Download merged firmware](firmware/InternetMonitor_3.2.6_Universal.merged.bin) (ESP32, offset 0x0)
 
 Use Chrome or Edge on a computer. Connect the board with a USB data cable, click Install and select its serial port. The full 4 MB image erases saved Wi-Fi, display and calibration settings. Keep your Wi-Fi details handy.
 
-## 3.2.5 stable release
+## 3.2.6 stable release
 
-The monitor checks connectivity every 10 seconds. The percentage shows successful checks out of the last six, or fewer during startup. After a successful check, two or more failures in that window trigger UNSTABLE. A failed check is shown immediately. Weak Wi-Fi and slow HTTP responses are shown separately.
+Open the IP address shown in DATA LOGGER from a browser on the same network. Compare connection health and HTTP response time over 30 minutes, 1, 6, 12 or 24 hours. The newest samples appear on the left. The device records one sample per minute in RAM until it restarts. CSV logging on microSD uses its own interval.
 
-The + and − buttons in Logger Settings change the CSV interval. Changes are saved after you release the screen and pause for 1.5 seconds, or when you leave settings. This update also changes CPU monitoring to address reported restarts.
+USB only. Never use the merged image for OTA.
 
-[Download the Arduino sketch](InternetMonitor_3.2.5_Universal.zip). Extract the folder and keep `build_opt.h` beside the sketch. It enables software SPI for SdFat without changing other projects. Built with Arduino ESP32 4.0.0, ESP32-WROOM-DA, 4 MB, Minimal SPIFFS, Adafruit GFX 2.0.1, ILI9341 1.7.1, ST7735/ST7789 1.12.0, BusIO 1.17.4, XPT2046 Touchscreen 1.4 and SdFat Adafruit Fork 2.3.103.
+SHA-256 `60fad870ca28085b44bc8af2de8648c3b6c5659b8f9a1a8501bec1891c2aa161`
 
-[Previous 3.2.3 USB image](firmware/InternetMonitor_3.2.3_Universal.merged.bin). The separate OTA preview is unchanged.
+[Download the Arduino sketch](InternetMonitor_3.2.6_Universal.zip). Extract the folder and keep `build_opt.h` beside the sketch. It enables software SPI for SdFat without changing other projects. Built with Arduino ESP32 4.0.0, ESP32-WROOM-DA, 4 MB, Minimal SPIFFS, Adafruit GFX 2.0.1, ILI9341 1.7.1, ST7735/ST7789 1.12.0, BusIO 1.17.4, XPT2046 Touchscreen 1.4 and SdFat Adafruit Fork 2.3.103.
+
+[Previous 3.2.5 USB image](firmware/InternetMonitor_3.2.5_Universal.merged.bin). The separate OTA preview is unchanged.
 
 ## Display setup
 
-At first boot, tap to switch display drivers or wait 8 seconds for the next preview. When the screen looks correct, press and hold for 2 seconds to save. To choose again, hold the screen during reset until DISPLAY SETUP appears.
+Tap to switch between ST7789 and ILI9341 or wait 8 seconds for the other preview. Hold for 2 seconds and release to confirm. On LANDSCAPE, tap to rotate 180° until the arrow points up. Hold again for 2 seconds and release. Touch the three calibration targets if prompted.
 
 ## What’s new since 2.5
 
