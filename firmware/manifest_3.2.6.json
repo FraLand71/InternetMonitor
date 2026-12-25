@@ -6,7 +6,7 @@
       "chipFamily": "ESP32",
       "parts": [
         {
-          "path": "InternetMonitor_3.2.6_Universal.merged.bin",
+          "path": "InternetMonitor_3.2.6_Universal.merged.bin?v=29a627db",
           "offset": 0
         }
       ]

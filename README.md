@@ -12,7 +12,7 @@ Open the IP address shown in DATA LOGGER from a browser on the same network. Com
 
 USB only. Never use the merged image for OTA.
 
-SHA-256 `60fad870ca28085b44bc8af2de8648c3b6c5659b8f9a1a8501bec1891c2aa161`
+SHA-256 `29a627db99b2d96a5cb227b7a63004f661d3e061851276a5f5f2c692579c38cd`
 
 [Download the Arduino sketch](InternetMonitor_3.2.6_Universal.zip). Extract the folder and keep `build_opt.h` beside the sketch. It enables software SPI for SdFat without changing other projects. Built with Arduino ESP32 4.0.0, ESP32-WROOM-DA, 4 MB, Minimal SPIFFS, Adafruit GFX 2.0.1, ILI9341 1.7.1, ST7735/ST7789 1.12.0, BusIO 1.17.4, XPT2046 Touchscreen 1.4 and SdFat Adafruit Fork 2.3.103.
 
