@@ -1,0 +1,15 @@
+{
+  "name": "Internet Monitor Universal",
+  "version": "3.3.1",
+  "builds": [
+    {
+      "chipFamily": "ESP32",
+      "parts": [
+        {
+          "path": "InternetMonitor_3.3.1_Universal.merged.bin",
+          "offset": 0
+        }
+      ]
+    }
+  ]
+}
